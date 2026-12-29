@@ -59,11 +59,16 @@ Reads `package.json`, `pubspec.yaml` or `build.gradle` to check dependencies, an
 
 ## Tools I use
 
-| | |
-| :--- | :--- |
-| **Mobile** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=dark"><img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio&theme=light" height="40" alt="Flutter, Dart, Kotlin, Android Studio"></picture> |
-| **Web** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind&theme=dark"><img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind&theme=light" height="40" alt="React, Next.js, TypeScript, Tailwind CSS"></picture> |
-| **Backend** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,postgres,prisma,firebase,supabase&theme=dark"><img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma,firebase,supabase&theme=light" height="40" alt="Node.js, PostgreSQL, Prisma, Firebase, Supabase"></picture> |
-| **Workflow** | <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,figma,vercel&theme=dark"><img src="https://skillicons.dev/icons?i=git,github,figma,vercel&theme=light" height="40" alt="Git, GitHub, Figma, Vercel"></picture> |
+**Mobile**<br>
+<img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,androidstudio" height="40" alt="Flutter, Dart, Kotlin, Android Studio">
+
+**Web**<br>
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,tailwind" height="40" alt="React, Next.js, TypeScript, Tailwind CSS">
+
+**Backend**<br>
+<img src="https://skillicons.dev/icons?i=nodejs,postgres,prisma,firebase,supabase" height="40" alt="Node.js, PostgreSQL, Prisma, Firebase, Supabase">
+
+**Workflow**<br>
+<img src="https://skillicons.dev/icons?i=git,github,figma,vercel" height="40" alt="Git, GitHub, Figma, Vercel">
 
 I'm learning Swift and SwiftUI next.

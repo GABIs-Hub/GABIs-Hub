@@ -52,12 +52,10 @@ Reads `package.json`, `pubspec.yaml` or `build.gradle` to check dependencies, an
 
 ## Experience
 
-| When | Role | What I did |
-| :--- | :--- | :--- |
-| Jul 2025 – now | **Frontend Developer**, NACOS DU | Shipped 15+ components for a student election platform used by 200+ students, in a team of 12 |
-| Jul 2025 – now | **Freelance Software Developer** | Delivered 5+ client websites and software projects |
-| 2026 | **Product / Technical Lead**, Gbanner Systems | Set direction and ran progress reviews across design and development |
-| 2024 – 2028 | **Software Engineering student** | Dominion University, Ibadan |
+- **Frontend Developer, NACOS DU** (Jul 2025 – now). Shipped 15+ components for a student election platform used by 200+ students, in a team of 12.
+- **Freelance Software Developer** (Jul 2025 – now). Delivered 5+ client websites and software projects.
+- **Product / Technical Lead, Gbanner Systems** (2026). Set direction and ran progress reviews across design and development.
+- **Software Engineering student, Dominion University** (2024 – 2028).
 
 ## Tools I use
 

@@ -13,48 +13,35 @@ I'm open to mobile, frontend and full-stack roles, and to freelance projects.
 
 ### BizLedger
 
-An offline-first sales and inventory app for small businesses such as shops, cafeterias and salons. It covers 20+ workflows, including debt tracking, reports and backup. It warns the owner before a sale goes below cost.
+*What happens to a shop's books if the phone dies halfway through a sale?*
 
-`Flutter` `Riverpod` `Drift / SQLite` `PostgreSQL` &nbsp; [Case study](https://gabis-workspace.vercel.app/work/bizledger) · [Docs](https://github.com/GABIs-Hub/BizLedger_Docs)
+A sales, stock and debt book for small shops that works with no internet. Version 1.0 is built and backed by 440+ automated tests.
 
-### Acire Ventures Sales System
+<a href="https://gabis-workspace.vercel.app/work/bizledger"><img src="./assets/bizledger.jpg" alt="Four BizLedger screens: dashboard, new sale, customer debts and reports" width="100%"></a>
 
-A web system for products, sales, invoices and reservations, with different access for each role. Completed sales can be corrected without losing the transaction history.
+`Flutter` `Riverpod` `Drift / SQLite` &nbsp; [Watch it work](https://gabis-workspace.vercel.app/work/bizledger) · [Docs](https://github.com/GABIs-Hub/BizLedger_Docs)
 
-`Next.js` `TypeScript` `Prisma` `PostgreSQL` &nbsp; [Case study](https://gabis-workspace.vercel.app/work/acire-ventures-sales-system)
+### Sales and stock system (confidential client)
+
+*Two people sell the last item at the same moment. Who gets it?*
+
+A web system for a business where several staff sell from the same stock. Runs 230+ automated tests on every push.
+
+`Next.js` `TypeScript` `Prisma` `PostgreSQL` &nbsp; [See the answer](https://gabis-workspace.vercel.app/work/sales-and-stock-system)
 
 ### GABI brand studio
 
-Describe a business in a sentence and get a brand kit: name, colours, fonts, logos and tone of voice. It still works without an AI key, using a built-in generator.
+*How does an AI product keep working when the AI doesn't?*
 
-`React` `TypeScript` `Tailwind CSS` &nbsp; [Case study](https://gabis-workspace.vercel.app/work/gabi) · [Code](https://github.com/GABIs-Hub/AI-Brand-Studio)
+Describe a business in a sentence and get a brand kit: name, colours, fonts, logo and tone of voice.
 
-### DepSense API
-
-Reads `package.json`, `pubspec.yaml` or `build.gradle` to check dependencies, and explains stack traces in plain English.
-
-`Node.js` `REST` &nbsp; [Case study](https://gabis-workspace.vercel.app/work/depsense-api)
-
-## Live sites
-
-<table>
-  <tr>
-    <td width="33%"><a href="https://deboga.vercel.app"><img src="./assets/site-deborah.jpg" alt="Deborah Ogabi's portfolio, dark navy with gold serif type"></a></td>
-    <td width="33%"><a href="https://favour-ogabi.vercel.app"><img src="./assets/site-favour.jpg" alt="Favour Ogabi's architecture portfolio, off-white with large serif type"></a></td>
-    <td width="33%"><a href="https://isaac-ogabi.vercel.app"><img src="./assets/site-isaac.jpg" alt="Isaac Ogabi's engineering portfolio, dark with orange accents"></a></td>
-  </tr>
-  <tr>
-    <td><b>Deborah Ogabi</b><br>Operations and international education<br><a href="https://github.com/GABIs-Hub/deborah-portfolio">Code</a></td>
-    <td><b>Favour Ogabi</b><br>Architecture<br><a href="https://github.com/GABIs-Hub/favour-portfolio">Code</a></td>
-    <td><b>Isaac Ogabi</b><br>Building engineering and QA/QC<br><a href="https://github.com/GABIs-Hub/isaac-portfolio">Code</a></td>
-  </tr>
-</table>
+`React` `TypeScript` `Express` `PostgreSQL` &nbsp; [Watch it work](https://gabis-workspace.vercel.app/work/gabi)
 
 ## Experience
 
 - **Frontend Developer, NACOS DU** (Jul 2025 – now). Shipped 15+ components for a student election platform used by 200+ students, in a team of 12.
 - **Freelance Software Developer** (Jul 2025 – now). Delivered 5+ client websites and software projects.
-- **Product / Technical Lead, Gbanner Systems** (2026). Set direction and ran progress reviews across design and development.
+- **Software Engineering Intern, Team Lead, GBanner Systems** (Jul – Sep 2026). Led 12 interns on the company website.
 - **Software Engineering student, Dominion University** (2024 – 2028).
 
 ## Tools I use
